@@ -42,7 +42,7 @@ Passionate about designing and modernizing scalable web applications, REST micro
 
 - **AWS Certified Cloud Practitioner**
 - **Master's Degree in Social Science** — *Purbanchal University, Kathmandu, Nepal*
-- **Additional Coursework:** *Introduction to CS and Programming Using Python — MIT OpenCourseWare*[cite: 2]
+- **Additional Coursework:** *Introduction to CS and Programming Using Python — MIT OpenCourseWare*
 
 ---
 
