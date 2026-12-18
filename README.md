@@ -17,7 +17,7 @@ Passionate about designing and modernizing scalable web applications, REST micro
 | **Databases & Messaging** | MongoDB, Oracle, MySQL, PostgreSQL, Oracle Message Queues, Enterprise Application Messaging |
 | **Cloud & Infrastructure** | AWS, Microsoft Azure, AWS CLI, Azure CLI, Oracle WebLogic Server, Linux Clusters, Docker, Docker Compose |
 | **DevOps, Testing & Tooling** | CI/CD, Azure Pipelines, Git, GitHub, Git Bash, JUnit (90%+ Coverage), IntelliJ IDEA, Eclipse, Visual Studio |
-| **AI, Security & Delivery** | OpenAI GPT APIs, Conversational AI, Text-to-Speech (TTS), Speech-to-Text (STT), RBAC, Agile/Scrum, Jira[cite: 1] |
+| **AI, Security & Delivery** | OpenAI GPT APIs, Conversational AI, Text-to-Speech (TTS), Speech-to-Text (STT), RBAC, Agile/Scrum, Jira|
 
 ---
 
@@ -27,14 +27,14 @@ Passionate about designing and modernizing scalable web applications, REST micro
 *Building conversational AI services, backend APIs, and automated Azure delivery pipelines.*
 - **Conversational AI & Voice:** Integrated OpenAI GPT APIs and open-source TTS/STT services into Node.js/REST backends, cutting response times by **35%** and reducing speech-processing error rates by **20%**.
 - **CI/CD Automation:** Managed Azure infrastructure and built GitHub/Azure Pipelines workflows, cutting build and release time by **40%** and boosting deployment frequency by **50%**.
-- **Quality & Security:** Implemented RBAC-protected chat UI workflows and designed JUnit test suites achieving **90%+ code coverage** across core services[cite: 1, 2].
+- **Quality & Security:** Implemented RBAC-protected chat UI workflows and designed JUnit test suites achieving **90%+ code coverage** across core services
 
 ### **Java Developer** *
 *Modernizing monolithic enterprise systems into cloud-native microservices on AWS.*
 - **Microservices Modernization:** Decomposed **8 monolithic Java EE modules** into **15 independent Spring Boot microservices & REST APIs** on AWS using Java 8, 11, and 17.
 - **Data Migration:** Migrated on-premises applications to AWS and **~250 GB** of relational data (20+ SQL tables) to MongoDB with **zero data loss** and automated validation.
 - **Enterprise Operations:** Supported mission-critical Oracle WebLogic Server apps on Linux clusters, managed real-time Oracle Message Queues, and automated reporting via Cookiecutter templates and Python/CLI scripts.
-- **Process Improvement:** Streamlined troubleshooting workflows and technical documentation, improving resolution efficiency by **15%**[cite: 2].
+- **Process Improvement:** Streamlined troubleshooting workflows and technical documentation, improving resolution efficiency by **15%**
 
 ---
 
