@@ -1,59 +1,51 @@
-# Hi, I'm Pradeep 👋 
-## Building Scalable Data Architectures | Distributed Systems | Cloud Infrastructure
+# Hi, I'm Pradeep 👋
 
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=3670A0&width=500&lines=Expert+in+Spark+%26+Databricks;AWS+and+Azure+Certified;Event-Driven+Architecture;6%2B+Years+of+Big+Data+Experience" alt="Typing SVG" />
-</p>
+## Full Stack & Backend Software Engineer | Java, Spring Boot, Cloud Modernization & Conversational AI
 
-Passionate about transforming complex data challenges into high-performance, distributed solutions. My focus is on engineering resilient ETL/ELT pipelines and real-time streaming architectures that drive business value across **Banking, Healthcare, and Retail** sectors.
+Passionate about designing and modernizing scalable web applications, REST microservices, and responsive frontend components. I specialize in **Java (8, 11, 17), Spring Boot, Angular, and Node.js**, with hands-on experience integrating NLP/conversational AI capabilities, automating CI/CD workflows, and migrating enterprise workloads to AWS and Azure.
+
+- ☁️ **Certification:** AWS Certified Cloud Practitioner (Exp. September 7, 2027)
+- 📍 **Location:** USA [cite: 1]
 
 ---
 
-### 🚀 Technical Expertise
+## 🚀 Technical Expertise
 
-| Category | High-Impact Stack |
+| Category | Stack |
 | :--- | :--- |
-| **Languages** | `Python` • `SQL (Advanced)` • `Java 8, 11, 17` • `Scala` • `Bash` |
-| **Data Engineering** | `Apache Spark (PySpark)` • `dbt` • `Databricks` • `Kafka` • `Flink` |
-| **Cloud Platforms** | `AWS (Glue, Redshift, EMR, Lambda)` • `Azure (ADF, Synapse)` • `GCP` |
-| **Warehousing** | `Snowflake` • `Delta Lake` • `PostgreSQL` • `BigQuery` |
-| **Orchestration** | `Airflow` • `Terraform` • `Docker` • `GitHub Actions` • `Jenkins` |
-| **ML & Analytics** | `MLflow` • `SageMaker` • `Pandas` • `Power BI` • `Tableau` |
+| **Languages & Frameworks** | Java (8, 11, 17), Java/JEE, Spring Boot, Node.js, JavaScript, Angular, Django REST Framework, SQL, Hibernate ORM, JPA, EJB |
+| **Databases & Messaging** | MongoDB, Oracle, MySQL, PostgreSQL, Oracle Message Queues, Enterprise Application Messaging |
+| **Cloud & Infrastructure** | AWS, Microsoft Azure, AWS CLI, Azure CLI, Oracle WebLogic Server, Linux Clusters, Docker, Docker Compose |
+| **DevOps, Testing & Tooling** | CI/CD, Azure Pipelines, Git, GitHub, Git Bash, JUnit (90%+ Coverage), IntelliJ IDEA, Eclipse, Visual Studio |
+| **AI, Security & Delivery** | OpenAI GPT APIs, Conversational AI, Text-to-Speech (TTS), Speech-to-Text (STT), RBAC, Agile/Scrum, Jira[cite: 1] |
 
 ---
 
-## 📊 GitHub Metrics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pokhrel-dev&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pokhrel-dev&layout=compact&theme=github_dark" height="180px" />
-</p>
+## 🛠️ Featured Professional Experience
 
-### 🛠️ Featured Professional Experience
+### **Java Software Engineer***
+*Building conversational AI services, backend APIs, and automated Azure delivery pipelines.*
+- **Conversational AI & Voice:** Integrated OpenAI GPT APIs and open-source TTS/STT services into Node.js/REST backends, cutting response times by **35%** and reducing speech-processing error rates by **20%**.
+- **CI/CD Automation:** Managed Azure infrastructure and built GitHub/Azure Pipelines workflows, cutting build and release time by **40%** and boosting deployment frequency by **50%**.
+- **Quality & Security:** Implemented RBAC-protected chat UI workflows and designed JUnit test suites achieving **90%+ code coverage** across core services[cite: 1, 2].
 
-#### 🏦 Banking & Financial Analytics
-*Architecting distributed ledger processing and fraud detection systems.*
-* **Impact:** Managed Spark pipelines processing **3 TB/day**, reducing fraud alert latency by **35%**.
-* **Tech:** Java 17, Spring Boot, Apache Kafka, Snowflake, AWS Glue.
-
-#### 🏥 Healthcare Claims & Risk Scoring
-*Consolidated eligibility and EHR data into secure, HIPAA-compliant data lakes.*
-* **Impact:** Developed dbt models that reduced actuarial reporting turnaround by **15%**.
-* **Tech:** Azure Data Factory, Snowflake, dbt, Great Expectations.
-
-#### 🛒 Retail & Supply Chain Analytics
-*Engineered ingestion frameworks to migrate legacy on-prem data to cloud clusters.*
-* **Impact:** Improved SKU catalog processing speed and inventory update latency by **25%**.
-* **Tech:** PySpark, AWS Redshift, Terraform, Apache Airflow.
+### **Java Developer** *
+*Modernizing monolithic enterprise systems into cloud-native microservices on AWS.*
+- **Microservices Modernization:** Decomposed **8 monolithic Java EE modules** into **15 independent Spring Boot microservices & REST APIs** on AWS using Java 8, 11, and 17.
+- **Data Migration:** Migrated on-premises applications to AWS and **~250 GB** of relational data (20+ SQL tables) to MongoDB with **zero data loss** and automated validation.
+- **Enterprise Operations:** Supported mission-critical Oracle WebLogic Server apps on Linux clusters, managed real-time Oracle Message Queues, and automated reporting via Cookiecutter templates and Python/CLI scripts.
+- **Process Improvement:** Streamlined troubleshooting workflows and technical documentation, improving resolution efficiency by **15%**[cite: 2].
 
 ---
 
-### 📜 Certifications
-* ****AWS Certified Cloud Practitioner** 
+## 🎓 Education & Certifications
+
+- **AWS Certified Cloud Practitioner** — *Valid through September 7, 2027*
+- **Master's Degree in Social Science** — *Purbanchal University, Kathmandu, Nepal*
+- **Additional Coursework:** *Introduction to CS and Programming Using Python — MIT OpenCourseWare*[cite: 2]
+
 ---
 
 ## 🤝 Connect with me
-<p align="left">
-<a href="mailto:YOUR_EMAIL_HERE" target="_blank">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-</p>
+
+[![Email](https://img.shields.io/badge/Email-ppokhrel.md%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ppokhrel.md@gmail.com)
