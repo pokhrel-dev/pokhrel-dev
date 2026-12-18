@@ -4,8 +4,8 @@
 
 Passionate about designing and modernizing scalable web applications, REST microservices, and responsive frontend components. I specialize in **Java (8, 11, 17), Spring Boot, Angular, and Node.js**, with hands-on experience integrating NLP/conversational AI capabilities, automating CI/CD workflows, and migrating enterprise workloads to AWS and Azure.
 
-- ☁️ **Certification:** AWS Certified Cloud Practitioner (Exp. September 7, 2027)
-- 📍 **Location:** USA [cite: 1]
+- ☁️ **Certification:** AWS Certified Cloud Practitioner
+- 📍 **Location:** USA
 
 ---
 
@@ -40,7 +40,7 @@ Passionate about designing and modernizing scalable web applications, REST micro
 
 ## 🎓 Education & Certifications
 
-- **AWS Certified Cloud Practitioner** — *Valid through September 7, 2027*
+- **AWS Certified Cloud Practitioner**
 - **Master's Degree in Social Science** — *Purbanchal University, Kathmandu, Nepal*
 - **Additional Coursework:** *Introduction to CS and Programming Using Python — MIT OpenCourseWare*[cite: 2]
 
